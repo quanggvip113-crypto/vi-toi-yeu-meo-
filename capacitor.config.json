@@ -1,0 +1,8 @@
+{
+  "appId": "com.vitoiyeumeo.game",
+  "appName": "Vì tôi yêu mèo",
+  "webDir": "www",
+  "backgroundColor": "#0b0d1e",
+  "ios": { "contentInset": "never", "backgroundColor": "#0b0d1e" },
+  "android": { "backgroundColor": "#0b0d1e" }
+}

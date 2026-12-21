@@ -1,0 +1,1 @@
+{"name":"vi-toi-yeu-meo","version":"1.0.0","private":true,"description":"Vì tôi yêu mèo - game ghép mèo","dependencies":{"@capacitor/android":"^9.0.0","@capacitor/cli":"^8.6.3","@capacitor/core":"^9.0.0"},"devDependencies":{"@capacitor/assets":"^4.0.0"}}
